@@ -1,0 +1,10 @@
+{
+  "name": "Day Pass - Portsmouth",
+  "short_name": "Day Pass",
+  "description": "Offline PWA for displaying a ticket-style animation",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c1c59",
+  "theme_color": "#0c1c59",
+  "icons": []
+}
